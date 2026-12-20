@@ -30,6 +30,14 @@
 .play-link span{flex:none}
 .site-header nav a:focus-visible,.art-bottom a:focus-visible,.play-link:focus-visible,.footer-inner>a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 </style>
+<style>
+.game-picks{margin:0 0 1.5rem}
+.game-picks ul{list-style:none;padding:0;margin:.65rem 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+.game-picks a{display:grid;gap:.2rem;align-content:start;height:100%;padding:.85rem 1rem;border:1px solid #647e64;border-radius:12px;color:#e9f1e3;background:#163c33;text-decoration:none;min-height:44px}
+.game-picks a:hover,.game-picks a:focus-visible{outline:2px solid #e7d58e;outline-offset:2px}
+.game-picks small{color:#f0dc96;font-weight:700}.game-picks span{font-size:.9rem}
+@media(max-width:680px){.game-picks ul{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -58,7 +66,7 @@
 </a>
 <div class="hero-meta">
 <span>
-<strong class="game-count">13</strong> playable now</span>
+<strong class="game-count">15</strong> playable now</span>
 <span class="divider">
 </span>
 <span>Phone, tablet & desktop</span>
@@ -67,7 +75,7 @@
 <div class="hero-art" aria-label="A preview of Bible Quest">
 <div class="art-top">
 <span>FEATURED ADVENTURE</span>
-<span>01 / <span class="game-count-padded">13</span>
+<span>01 / <span class="game-count-padded">15</span>
 </span>
 </div>
 <a class="hero-image-link" href="https://crownofthornsworship.github.io/bible-quest/" target="_blank" rel="noopener" aria-label="Play Bible Quest">
@@ -90,11 +98,18 @@
 <span class="eyebrow">THE GAME SHELF</span>
 <h2>Pick your adventure.</h2>
 <p>
-<span class="game-count-words">Fourteen</span> games are ready to try. Each opens in its own page.</p>
+<span class="game-count-words">Fifteen</span> games are ready to try. Each opens in its own page.</p>
 </div>
 <span class="count">
-<span class="game-count-padded">14</span> GAMES TO PLAY</span>
+<span class="game-count-padded">15</span> GAMES TO PLAY</span>
 </div>
+<section class="game-picks" aria-label="Not sure where to start?">
+<ul>
+<li><a href="https://crownofthornsworship.github.io/the-lost-sheep/" target="_blank" rel="noopener"><small>Start here</small><strong>The Lost Sheep</strong><span>Gather a flock in a short first meadow inspired by Jesus’ parable.</span></a></li>
+<li><a href="https://crownofthornsworship.github.io/bible-quest/" target="_blank" rel="noopener"><small>Play for the story</small><strong>Bible Quest</strong><span>Solve six Bible challenges and reach the story of Jesus’ death and resurrection.</span></a></li>
+<li><a href="https://crownofthornsworship.github.io/davids-sling/" target="_blank" rel="noopener"><small>Build a skill</small><strong>David’s Sling</strong><span>Start with simple targets and work up to trickier shots.</span></a></li>
+</ul>
+</section>
 <div class="game-grid">
 <article class="game-card">
 <a href="https://crownofthornsworship.github.io/larrys-great-golf-cart-race/" target="_blank" rel="noopener" aria-label="Play Larry's Great Golf Cart Race" class="card-image grass larry-cover">
