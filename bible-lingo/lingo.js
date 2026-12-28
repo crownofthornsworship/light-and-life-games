@@ -73,3 +73,14 @@ document.addEventListener('click',e=>{let b=e.target.closest('button,a[data-view
 if(!session||session.phase!=='quiz'||session.answered)return;if(b.dataset.option!==undefined){session.selected=Number(b.dataset.option);sessionPersist();drawSession()}else if(b.dataset.token!==undefined){let i=Number(b.dataset.token);if(!session.order.includes(i))session.order.push(i);sessionPersist();drawSession()}else if(b.dataset.remove!==undefined){session.order=session.order.filter(i=>i!==Number(b.dataset.remove));sessionPersist();drawSession()}});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&view!=='session'){if(view==='learn')drawLearn();if(view==='rewards')drawRewards();persist()}});
 persist();go('learn');
+
+// Theme is a separate local preference, never touching lessons or XP.
+(function initTheme(){
+ const key='bible-lingo-theme', root=document.documentElement, toggle=$('themeToggle'), query=matchMedia('(prefers-color-scheme: dark)');
+ function saved(){try{const t=localStorage.getItem(key);return t==='dark'||t==='light'?t:null}catch{return null}}
+ let override=saved();
+ function apply(theme){const dark=theme==='dark';root.dataset.theme=dark?'dark':'light';document.querySelector('meta[name=theme-color]').content=dark?'#131d1a':'#f6f5ee';toggle.setAttribute('aria-pressed',String(dark));const label=dark?'Switch to light mode':'Switch to dark mode';toggle.setAttribute('aria-label',label);toggle.title=label;toggle.querySelector('span').textContent=dark?'☀':'☾'}
+ apply(override||(query.matches?'dark':'light'));
+ toggle.addEventListener('click',()=>{override=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(key,override)}catch{}apply(override)});
+ query.addEventListener?.('change',e=>{if(!override)apply(e.matches?'dark':'light')});
+})();
