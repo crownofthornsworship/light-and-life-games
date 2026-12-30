@@ -60,3 +60,18 @@
 [data-theme=dark] #toast{background:#406b42;color:#f5ffe9}
 [data-theme=dark] .lesson-card,[data-theme=dark] .question-card{background:var(--white);border-color:var(--border)}
 .theme-toggle{user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+
+/* Fourth course and full Cyrillic reference. Two columns on phones keep each card comfortably tappable. */
+.courses{grid-template-columns:repeat(4,minmax(0,1fr))}
+.course.ru .course-visual{background:linear-gradient(135deg,#f4b6b0,#a54752)}
+.lesson-word[lang=ru]{letter-spacing:normal}
+.alphabet{border:1px solid var(--border);border-radius:14px;padding:12px;margin:0 0 14px;background:var(--white)}
+.alphabet summary{padding:7px 0;font-weight:850;min-height:44px;cursor:pointer;color:var(--green)}
+.alphabet p,.russian-bible{font-size:.85rem;line-height:1.45;color:var(--muted);margin:8px 0}
+.alphabet-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}
+.alphabet-grid>div{display:grid;gap:2px;text-align:center;align-content:start;padding:8px 3px;border:1px solid var(--border);border-radius:9px;background:var(--paper)}
+.alphabet-grid b{font-size:1.12rem;color:var(--ink)}
+.alphabet-grid small{font-size:.68rem;color:var(--muted);overflow-wrap:anywhere}
+.russian-bible{margin:12px 0 16px;font-weight:750}
+.verse-links{display:flex;justify-content:center;gap:7px;flex-wrap:wrap}
+@media(max-width:650px){.courses{grid-template-columns:repeat(2,minmax(0,1fr))}.course{padding:11px}.course strong{font-size:1rem}.course-visual{height:55px}.alphabet-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}

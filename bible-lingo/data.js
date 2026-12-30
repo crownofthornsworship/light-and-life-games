@@ -82,5 +82,534 @@ const COURSES=[
 ['נָבִיא','prophet','navi','A noun for prophet.','Deuteronomy 18:15','H5030'],
 ['לֶחֶם','bread','lechem','May also refer to food more generally.','Deuteronomy 8:3','H3899'],
 ['לֵב','heart','lev','Can refer to the inner person, mind or heart.','Psalm 51:10','H3820']]}
-]}
+]},
+{
+  "id": "ru",
+  "name": "Russian",
+  "native": "Русский",
+  "icon": "Я",
+  "tag": "CYRILLIC & EVERYDAY FAITH",
+  "intro": "Learn to read Cyrillic, speak everyday Russian, and explore Bible vocabulary. Capitals in the pronunciation guide show the stressed syllable.",
+  "color": "ru",
+  "units": [
+    {
+      "title": "Meet Cyrillic",
+      "icon": "🔤",
+      "goal": "Learn six common letters, including some that look like English letters.",
+      "verse": "",
+      "letters": true,
+      "words": [
+        [
+          "А а",
+          "a sound",
+          "ah",
+          "Like a in father. The Russian letter looks like English A; unstressed vowels often sound different.",
+          ""
+        ],
+        [
+          "В в",
+          "v sound",
+          "veh (letter name)",
+          "Like v in voice, not English B.",
+          ""
+        ],
+        [
+          "М м",
+          "m sound",
+          "em (letter name)",
+          "Like m in mother. Read ма as ma.",
+          ""
+        ],
+        [
+          "Н н",
+          "n sound",
+          "en (letter name)",
+          "Like n in name, not English H.",
+          ""
+        ],
+        [
+          "Р р",
+          "r sound",
+          "er (letter name)",
+          "A tapped or rolled r, not English P.",
+          ""
+        ],
+        [
+          "С с",
+          "s sound",
+          "es (letter name)",
+          "Like s in sun, not English C’s hard k sound.",
+          ""
+        ]
+      ]
+    },
+    {
+      "title": "Say hello",
+      "icon": "👋",
+      "goal": "Greet friends and strangers politely.",
+      "verse": "Romans 15:7",
+      "words": [
+        [
+          "Привет",
+          "Hi",
+          "pree-VYET",
+          "An informal greeting for friends or family.",
+          ""
+        ],
+        [
+          "Здравствуйте",
+          "Hello (polite)",
+          "ZDRAHST-vuy-tyeh",
+          "A polite greeting for strangers, adults or groups; the first в is usually silent.",
+          ""
+        ],
+        [
+          "Доброе утро",
+          "Good morning",
+          "DOH-bruh-yeh OO-truh",
+          "Use in the morning.",
+          ""
+        ],
+        [
+          "Как дела?",
+          "How are things?",
+          "kahk dee-LAH",
+          "A conversational way to ask how someone is doing.",
+          ""
+        ],
+        [
+          "Спасибо",
+          "Thank you",
+          "spah-SEE-buh",
+          "A useful word in every conversation.",
+          ""
+        ],
+        [
+          "До свидания",
+          "Goodbye (polite)",
+          "duh svee-DAH-nee-yuh",
+          "A polite farewell.",
+          ""
+        ]
+      ]
+    },
+    {
+      "title": "Love your neighbor",
+      "icon": "🤝",
+      "goal": "Offer food, water, and practical help.",
+      "verse": "Matthew 25:35",
+      "words": [
+        [
+          "Вам нужна помощь?",
+          "Do you need help? (polite)",
+          "vahm noozh-NAH POH-muhshch",
+          "Use Вам for polite singular or plural you. This is an offer, not an obligation.",
+          ""
+        ],
+        [
+          "Хотите воды?",
+          "Would you like some water?",
+          "khah-TEE-tyeh vuh-DIH",
+          "A polite offer to one person or a group.",
+          "Matthew 25:35"
+        ],
+        [
+          "У нас есть еда",
+          "We have food",
+          "oo nahs yest yeh-DAH",
+          "Useful when sharing food. у нас means with us; есть here means there is/are.",
+          ""
+        ],
+        [
+          "Пожалуйста",
+          "Please / you’re welcome",
+          "pah-ZHAH-luh-stuh",
+          "Also used when handing something to someone.",
+          ""
+        ],
+        [
+          "Мы можем помочь",
+          "We can help",
+          "mih MOH-zhem pah-MOCH",
+          "A warm offer within your means.",
+          ""
+        ],
+        [
+          "Хорошего дня",
+          "Have a good day",
+          "khah-ROH-shuh-vuh dnyah",
+          "A friendly wish when saying goodbye.",
+          ""
+        ]
+      ]
+    },
+    {
+      "title": "Words of faith",
+      "icon": "✝",
+      "goal": "Recognize six core Bible words in Russian.",
+      "verse": "1 Corinthians 13:13",
+      "words": [
+        [
+          "вера",
+          "faith",
+          "VYEH-ruh",
+          "A noun for faith or belief.",
+          "Hebrews 11:1"
+        ],
+        [
+          "надежда",
+          "hope",
+          "nah-DYEZH-duh",
+          "A noun for hope.",
+          "Romans 15:13"
+        ],
+        [
+          "любовь",
+          "love",
+          "lyoo-BOHF",
+          "The soft sign ь softens the preceding consonant; final в is devoiced.",
+          "1 Corinthians 13:13"
+        ],
+        [
+          "благодать",
+          "grace",
+          "blah-gah-DAHT",
+          "In a Christian context, grace or gracious favor. The final т is softened.",
+          "Ephesians 2:8"
+        ],
+        [
+          "мир",
+          "peace",
+          "meer",
+          "Can also mean world; context tells you which sense is intended.",
+          "John 14:27"
+        ],
+        [
+          "Библия",
+          "Bible",
+          "BEEB-lee-yuh",
+          "Russian name for the Bible.",
+          "2 Timothy 3:16"
+        ]
+      ]
+    },
+    {
+      "title": "Open the Bible",
+      "icon": "📖",
+      "goal": "Recognize important Russian words used in Bible reading and prayer.",
+      "verse": "Mark 1:1",
+      "words": [
+        [
+          "Бог",
+          "God",
+          "bohkh",
+          "The nominative form of the word God. The final г is pronounced like kh in this word.",
+          "John 1:1"
+        ],
+        [
+          "Иисус",
+          "Jesus",
+          "ee-ee-SOOS",
+          "The Russian name of Jesus.",
+          "Matthew 1:21"
+        ],
+        [
+          "молитва",
+          "prayer",
+          "mah-LEET-vuh",
+          "A noun for prayer.",
+          "Acts 2:42"
+        ],
+        [
+          "Евангелие",
+          "Gospel",
+          "yeh-VAHN-geh-lee-yeh",
+          "The word for Gospel, or good news.",
+          "Mark 1:1"
+        ],
+        [
+          "слово",
+          "word",
+          "SLOH-vuh",
+          "A noun for word or utterance. Capitalized Слово in John 1 refers to the Word.",
+          "John 1:1"
+        ],
+        [
+          "спасение",
+          "salvation",
+          "spah-SYEH-nee-yeh",
+          "Can mean salvation or rescue.",
+          "Romans 1:16"
+        ]
+      ]
+    },
+    {
+      "title": "Prayer together",
+      "icon": "🙏",
+      "goal": "Invite prayer respectfully and express trust in God.",
+      "verse": "Philippians 4:6",
+      "words": [
+        [
+          "Можно помолиться?",
+          "May we pray?",
+          "MOHZH-nuh pah-mah-LEE-tsuh",
+          "A respectful request for permission to pray; context supplies the subject.",
+          ""
+        ],
+        [
+          "Давайте помолимся",
+          "Let’s pray",
+          "dah-VAHY-tyeh pah-MOH-leem-syuh",
+          "An invitation to a group or a polite invitation to one person.",
+          ""
+        ],
+        [
+          "Спасибо, Господи",
+          "Thank you, Lord",
+          "spah-SEE-buh GOS-puh-dee",
+          "Господи is the form used when addressing the Lord.",
+          ""
+        ],
+        [
+          "Дай нам мир",
+          "Give us peace",
+          "dahy nahm meer",
+          "A short, original prayer phrase.",
+          "John 14:27"
+        ],
+        [
+          "Помоги нам",
+          "Help us",
+          "pah-mah-GEE nahm",
+          "A brief request for God’s help.",
+          ""
+        ],
+        [
+          "Мы доверяем Тебе",
+          "We trust in You",
+          "mih duh-vyeh-RYAH-yem tyeh-BYEH",
+          "Capitalized Тебе here is a reverent form when addressing God.",
+          "Psalm 56:3"
+        ]
+      ]
+    },
+    {
+      "title": "Share the good news",
+      "icon": "📖",
+      "goal": "Read simple faith statements and Scripture invitations.",
+      "verse": "John 3:16",
+      "words": [
+        [
+          "Иисус любит тебя",
+          "Jesus loves you",
+          "ee-ee-SOOS LYOO-beet tyeh-BYAH",
+          "Тебя is informal singular you.",
+          "John 15:9"
+        ],
+        [
+          "Бог благ",
+          "God is good",
+          "bohkh blahk",
+          "A short affirmation. Благ is a short adjective, often heard in religious language.",
+          "Psalm 100:5"
+        ],
+        [
+          "Иисус жив",
+          "Jesus is alive",
+          "ee-ee-SOOS zheef",
+          "Жив is the short form of the adjective alive.",
+          "Luke 24:5–6"
+        ],
+        [
+          "Иисус — Господь",
+          "Jesus is Lord",
+          "ee-ee-SOOS gas-POT",
+          "The dash marks the unstated present-tense is. Final д is devoiced and softened.",
+          "Romans 10:9"
+        ],
+        [
+          "Хотите почитать Библию?",
+          "Would you like to read the Bible?",
+          "khah-TEE-tyeh puh-chee-TAHT BEEB-lee-yoo",
+          "A polite, optional invitation. Библию is the direct-object form of Библия.",
+          ""
+        ],
+        [
+          "Есть надежда",
+          "There is hope",
+          "yest nah-DYEZH-duh",
+          "A brief, encouraging phrase.",
+          "Romans 15:13"
+        ]
+      ]
+    }
+  ],
+  "alphabet": [
+    [
+      "А",
+      "а",
+      "a"
+    ],
+    [
+      "Б",
+      "б",
+      "b"
+    ],
+    [
+      "В",
+      "в",
+      "v"
+    ],
+    [
+      "Г",
+      "г",
+      "g"
+    ],
+    [
+      "Д",
+      "д",
+      "d"
+    ],
+    [
+      "Е",
+      "е",
+      "ye / e"
+    ],
+    [
+      "Ё",
+      "ё",
+      "yo"
+    ],
+    [
+      "Ж",
+      "ж",
+      "zh"
+    ],
+    [
+      "З",
+      "з",
+      "z"
+    ],
+    [
+      "И",
+      "и",
+      "ee"
+    ],
+    [
+      "Й",
+      "й",
+      "y (as in yes)"
+    ],
+    [
+      "К",
+      "к",
+      "k"
+    ],
+    [
+      "Л",
+      "л",
+      "l"
+    ],
+    [
+      "М",
+      "м",
+      "m"
+    ],
+    [
+      "Н",
+      "н",
+      "n"
+    ],
+    [
+      "О",
+      "о",
+      "o"
+    ],
+    [
+      "П",
+      "п",
+      "p"
+    ],
+    [
+      "Р",
+      "р",
+      "rolled r"
+    ],
+    [
+      "С",
+      "с",
+      "s"
+    ],
+    [
+      "Т",
+      "т",
+      "t"
+    ],
+    [
+      "У",
+      "у",
+      "oo"
+    ],
+    [
+      "Ф",
+      "ф",
+      "f"
+    ],
+    [
+      "Х",
+      "х",
+      "kh"
+    ],
+    [
+      "Ц",
+      "ц",
+      "ts"
+    ],
+    [
+      "Ч",
+      "ч",
+      "ch"
+    ],
+    [
+      "Ш",
+      "ш",
+      "sh"
+    ],
+    [
+      "Щ",
+      "щ",
+      "soft shch"
+    ],
+    [
+      "Ъ",
+      "ъ",
+      "hard sign"
+    ],
+    [
+      "Ы",
+      "ы",
+      "ih (back vowel)"
+    ],
+    [
+      "Ь",
+      "ь",
+      "soft sign"
+    ],
+    [
+      "Э",
+      "э",
+      "eh"
+    ],
+    [
+      "Ю",
+      "ю",
+      "yu"
+    ],
+    [
+      "Я",
+      "я",
+      "ya"
+    ]
+  ]
+}
 ];
